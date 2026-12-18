@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
-public class Main{
-    public static void main(String[] args){
+public class Main {
+    public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
         //Task 11
@@ -36,7 +36,7 @@ public class Main{
         System.out.print("Search: ");
         int find13 = input.nextInt();
         boolean found13;
-        for (int i = 0; i < nums13.length; i++){
+        for (int i = 0; i < nums13.length; i++) {
             if (nums13[i] == find13) {
                 found13 = true;
                 System.out.println("Found at index: " + i);
@@ -72,7 +72,7 @@ public class Main{
         System.out.println();
         double total15 = 0;
         double avg = 0;
-        for (double price : prices15){
+        for (double price : prices15) {
             total15 += price;
             avg += price / prices15.length;
         }
@@ -84,13 +84,12 @@ public class Main{
         int score16 = 0;
         int pass16 = 0;
         System.out.println("Enter 6 scores.");
-        for (int i = 0; i < scores16.length; i++){
+        for (int i = 0; i < scores16.length; i++) {
             score16 = input.nextInt();
             if (score16 > 100 || score16 < 0) {
                 System.out.println("Invalid input.");
                 i--;
-            }
-            else {
+            } else {
                 scores16[i] = score16;
                 if (score16 >= 60)
                     pass16++;
@@ -125,7 +124,7 @@ public class Main{
         for (int num : match18)
             System.out.print(num + " ");
         System.out.println();
-        for (int i = 0; i < nums18.length; i++){
+        for (int i = 0; i < nums18.length; i++) {
             if (nums18[i] == match18[i])
                 match++;
         }
@@ -139,14 +138,14 @@ public class Main{
                 {-5, 63, -29}
         };
         int sum19;
-        for (int[] array : matrix19){
-            for (int num : array){
+        for (int[] array : matrix19) {
+            for (int num : array) {
                 System.out.print(num + " ");
             }
             System.out.println();
         }
         System.out.print("Sums: ");
-        for (int[] array : matrix19){
+        for (int[] array : matrix19) {
             sum19 = 0;
             for (int num : array)
                 sum19 += num;
@@ -160,9 +159,9 @@ public class Main{
                 {12, -53, 36, -8}
         };
         int max;
-        for (int i = 0; i < matrix20.length; i++){
+        for (int i = 0; i < matrix20.length; i++) {
             max = matrix20[i][0];
-            for (int j = 0; j < matrix20[i].length; j++){
+            for (int j = 0; j < matrix20[i].length; j++) {
                 System.out.print(matrix20[i][j] + " ");
                 if (matrix20[i][j] > max)
                     max = matrix20[i][j];
